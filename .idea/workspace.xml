@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ArtifactsWorkspaceSettings">
     <artifacts-to-build>
-      <artifact name="2.3.1_Spring_MVC-Hibernate.:war exploded" />
+      <artifact name="spring-mvc-crud:war exploded" />
     </artifacts-to-build>
   </component>
   <component name="AutoImportSettings">
@@ -10,14 +10,27 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="23f11e23-f384-4d2e-bff9-3923ec237e5e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/SpringBootCrudApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/7a9df772-ff32-40b3-ae1c-ba35ef298af7.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/7a9df772-ff32-40b3-ae1c-ba35ef298af7/storage_v2/_src_/schema/information_schema.FNRwLQ.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/7a9df772-ff32-40b3-ae1c-ba35ef298af7/storage_v2/_src_/schema/mysql.osA4Bg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/7a9df772-ff32-40b3-ae1c-ba35ef298af7/storage_v2/_src_/schema/performance_schema.kIw0nw.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/7a9df772-ff32-40b3-ae1c-ba35ef298af7/storage_v2/_src_/schema/sys.zb4BAA.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/config/AppConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/config/HibernateConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/config/WebInitializer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/config/WebInitializer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/config/HibernateConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/config/WebConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/config/WebInitializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/dao/UserDaoImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/dao/UserDaoImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/model/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/model/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/service/UserService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/krapivko/service/UserServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/krapivko/service/UserServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/views/edit-user.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/views/edit-user.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/views/users.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/views/users.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,9 +41,9 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Interface" />
-        <option value="Class" />
         <option value="JavaScript File" />
         <option value="Jsp File" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -69,9 +82,16 @@
     "JavaScript Debug.edit-user.jsp.executor": "Run",
     "JavaScript Debug.users.jsp.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.SpringBootCrudApplication.executor": "Run",
+    "Tomcat Server.Tomcat 11.0.20.executor": "Run",
     "Tomcat Server.Tomcat 9.0.116.executor": "Run",
     "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
@@ -100,15 +120,18 @@
         <entry key="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory">
           <value>
             <map>
-              <entry key="Tomcat 9.0.116" value="STOPPED" />
+              <entry key="Tomcat 11.0.20" value="STOPPED" />
             </map>
           </value>
         </entry>
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Tomcat Server.Tomcat 9.0.116">
+  <component name="RunManager" selected="JavaScript Debug.users-page">
     <configuration name="edit-user.jsp" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:8080/2_3_1_Spring_MVC_Hibernate__war_exploded/WEB-INF/views/edit-user.jsp">
+      <method v="2" />
+    </configuration>
+    <configuration name="users-page" type="JavascriptDebugType" uri="http://localhost:8080/users">
       <method v="2" />
     </configuration>
     <configuration name="users.jsp" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:8080/2_3_1_Spring_MVC_Hibernate__war_exploded/WEB-INF/views/users.jsp">
@@ -120,11 +143,24 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Tomcat 9.0.116" type="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory" factoryName="Local" APPLICATION_SERVER_NAME="Tomcat 9.0.116" ALTERNATIVE_JRE_ENABLED="false" nameIsGenerated="true">
+    <configuration name="SpringBootCrudApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="spring-mvc-crud" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="ru.krapivko.SpringBootCrudApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ru.krapivko.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Tomcat 11.0.20" type="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory" factoryName="Local" APPLICATION_SERVER_NAME="Tomcat 11.0.20" ALTERNATIVE_JRE_ENABLED="false" nameIsGenerated="true">
       <option name="OPEN_IN_BROWSER_URL" value="http://localhost:8080/users" />
       <option name="UPDATING_POLICY" value="restart-server" />
       <deployment>
-        <artifact name="2.3.1_Spring_MVC-Hibernate.:war exploded">
+        <artifact name="spring-mvc-crud:war exploded">
           <settings>
             <option name="CONTEXT_PATH" value="/" />
           </settings>
@@ -204,7 +240,7 @@
       <method v="2">
         <option name="Make" enabled="true" />
         <option name="BuildArtifacts" enabled="true">
-          <artifact name="2.3.1_Spring_MVC-Hibernate.:war exploded" />
+          <artifact name="spring-mvc-crud:war exploded" />
         </option>
       </method>
     </configuration>
@@ -286,12 +322,15 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="JavaScript Debug.users-page" />
       <item itemvalue="JavaScript Debug.edit-user.jsp" />
       <item itemvalue="JavaScript Debug.users.jsp" />
-      <item itemvalue="Tomcat Server.Tomcat 9.0.116" />
+      <item itemvalue="Spring Boot.SpringBootCrudApplication" />
+      <item itemvalue="Tomcat Server.Tomcat 11.0.20" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Spring Boot.SpringBootCrudApplication" />
         <item itemvalue="JavaScript Debug.users.jsp" />
         <item itemvalue="JavaScript Debug.edit-user.jsp" />
       </list>
@@ -321,10 +360,24 @@
       <workItem from="1775585386252" duration="408000" />
       <workItem from="1775585814829" duration="3599000" />
       <workItem from="1775652812541" duration="3023000" />
+      <workItem from="1776096375717" duration="191000" />
+      <workItem from="1776096601280" duration="6849000" />
+      <workItem from="1776103740155" duration="1243000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
